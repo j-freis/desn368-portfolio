@@ -1,0 +1,146 @@
+body {
+  background-color: black;
+}
+
+.body {
+  margin: 70px;
+}
+
+h1 {
+  color: #F9C135;
+  font-family: "Jockey One";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 0px;
+  margin-left: 70px;
+}
+
+h2 {
+  font-family: "Jockey One";
+}
+
+#matt {
+  width: 326.421px;
+  height: 387px;
+  aspect-ratio: 70/83;
+  border: 10px solid #F4004E;
+  margin-top: 0px;
+}
+
+figcaption {
+  color: #FF00D5;
+font-family: Audiowide;
+font-size: 10px;
+}
+
+#disc {
+  width: 250px;
+  height: 250px;
+  padding-left: 10px;
+}
+
+#bio {
+  background-color: #FFEA00;
+  color: #FF00D5;
+  font-family: Audiowide;
+  margin-top: 37px;
+  margin-right: 70px;
+  margin-bottom: 57px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.image-col {
+  display: inline-block;
+}
+
+
+
+  
+.skull1 {
+  background-color: #FD2220;
+   display: block;
+  margin: auto;
+  margin-bottom: 30px;
+}
+
+#timeline {
+  background-color: #FD03D5;
+  color: #F2FD00;
+  font-family: Audiowide;
+  font-size: 14px;
+  line-height: 40px;
+  margin-top: 37px;
+  margin-right: 70px;
+  margin-bottom: 57px;
+  padding-top: 12px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  text-align: center;
+}
+
+.skull2 {
+  background-color: #00FE00;
+   display: block;
+  margin: auto;
+  margin-bottom: 30px;
+}
+
+blockquote {
+  color: #00FFC7;
+  font-size: 32px;
+  margin-bottom: -5px;
+}
+
+.quoted {
+  color: #00FFC7;
+  margin-top: -10px;
+  font-size: 20px;
+}
+
+#quote {
+  color: #00FFC7;
+  text-align: center;
+  background-color: #FF7E01;
+ padding-bottom: 10px;
+  padding-top: 10px;
+  padding-left: 100px;
+  padding-right: 100px;
+ 
+}
+
+.skull3 {
+  background-color: #00FFC7;
+  display: block;
+  margin: auto;
+  margin-top: 30px;
+  margin-bottom: 30px;
+
+}
+
+#more {
+  color: #FFEA00;
+  background-color: #FD2220;
+  padding: 10px
+}
+
+h5 {
+  color: #A700FE;
+}
+
+.source {
+color: #A700FE;
+font-family: Audiowide;
+font-size: 12px;
+}
+
+footer {
+  color: #A700FE;
+font-family: Audiowide;
+font-size: 12px;
+}
