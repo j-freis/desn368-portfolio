@@ -126,7 +126,7 @@ img {
 }
 
 a:hover {
-  background-image: url(img/sparkle.gif);
+  background-image: url(../../images/sparkle.gif);
  
   
 }
