@@ -127,7 +127,7 @@ img {
 
 a:hover {
   background-image: url(img/sparkle.gif);
-  display: block;
+ 
   
 }
 
@@ -209,9 +209,8 @@ html {
     flex-direction: column;
     gap: 30px;
   }
-  .deco {
-    display: none;
-  }
+ 
+  
   .close-btn {
     display: block;
     position: absolute;
