@@ -13,7 +13,7 @@
 html {
   background-color: var(--blue);
   scroll-behavior: smooth;
-  background-image: url(/img/vintage-speckles.png);
+  background-image: url(img/vintage-speckles.png);
 }
 
 header,
