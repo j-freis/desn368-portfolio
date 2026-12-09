@@ -1,0 +1,323 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue: #1C2C6E;
+  --teal: #39D2C5;
+  --yellow: #F3E9B1; 
+}
+
+html {
+  background-color: var(--blue);
+  scroll-behavior: smooth;
+  background-image: url(/img/vintage-speckles.png);
+}
+
+header,
+footer {
+  padding: 32px 16px;
+}
+
+h1 {
+  color: white;
+  -webkit-text-stroke: 1px var(--teal);
+  text-align: center;
+  font-family: "Freckle Face", system-ui;
+  font-size: 200px;
+  margin-bottom: 5px;
+}
+
+h3 {
+  color: var(--teal);
+  font-size: 90px;
+  padding: 5px;
+  margin: 5px;
+}
+
+h4, .info{
+  color: var(--blue);
+  border-radius: 25px;
+  border: 5px solid #39D2C5;
+  background: white;
+  font-family: "Fredoka", sans-serif;
+  font-size: 30px;
+  width: 32rem;
+  margin-inline: auto;
+  padding: 10px;
+}
+
+h4 {
+  width: fit-content;
+}
+
+p {
+  font-family: "Fredoka", sans-serif;
+  font-size: 25px;
+  color: var(--blue);
+  padding: 5px;
+}
+
+.title {
+  color: var(--teal);
+}
+
+#talk, .info {
+  border-radius: 25px;
+  border: 5px solid #39D2C5;
+  background: white;
+  width: 32rem;
+  margin-inline: auto;
+  text-align: center;
+  font-family: "Fredoka", sans-serif;
+  font-size: 25px;
+  margin-top: 20px;
+  padding-top: 10px;
+  padding-bottom: 25px;
+}
+
+#offer-text {
+  border-radius: 25px;
+  border: 5px solid #39D2C5;
+  background: white;
+  width: 32rem;
+  margin-inline: auto;
+  font-family: "Fredoka", sans-serif;
+  font-size: 90px;
+}
+
+#offers h4 {
+  padding-bottom: 4px;
+}
+
+#extras, ol {
+  font-family: "Fredoka", sans-serif;
+  font-size: 30px;
+  color: var(--blue);
+  border-radius: 25px;
+  border: 5px solid #39D2C5;
+  background: white;
+  width: 32rem;
+  margin-inline: auto;
+  padding: 5px;
+}
+
+ol {
+  padding: 40px;
+}
+
+#extra {
+  border: none;
+  background: none;
+  color: var(--teal);
+}
+
+input, textarea {
+  background: var(--yellow);
+}
+
+button {
+  position: relative;
+  width: 30px;
+  height: 30px;
+}
+
+#button-star {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  width: 230%;
+  height: 230%;
+  transform: translate(-50%, -50%);
+  padding-top: 5px;
+}
+
+#message {
+  display: block;
+  width: min(100%, 20rem);
+  margin-inline: auto;
+}
+
+#talk p:last-child {
+  margin-top: 1rem;
+}
+
+footer {
+  font-family: "Fredoka", sans-serif;
+  font-size: 15px;
+  color: white;
+  font-style: italic;
+}
+
+
+
+#container {
+  display: flex;
+  max-width: 100%;
+  height: auto;
+  padding: 100px;
+  
+}
+
+#content {
+  flex: 1;
+  text-align: center;
+  margin: auto;
+ 
+}
+
+#olly {
+  display: block;
+  margin: auto;
+}
+
+
+.gif {
+  max-width: 100%;
+  height: auto;
+}
+
+.img-star {
+  display: inline-block;
+  padding: 30px;
+}
+
+/*DESKTOP*/
+@media (min-width: 641px) {
+  .container {
+    flex-direction: row;
+  }
+  section {
+  position: relative;
+  z-index: 0;
+  margin-bottom: 20px;
+}
+
+  
+body {
+  overflow-x: hidden;
+}
+  
+#sites {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  justify-items: center;
+  margin-inline: auto;
+}
+
+#sites .gif:last-child {
+  grid-column: 1 / -1;
+}
+  
+.star {
+  position: absolute;
+  opacity: 75%;
+  z-index: -1;
+}
+
+#one {
+  top: 350px;
+  left: 1150px;
+}
+
+#two {
+  top: 1000px;
+  right: 1300px;
+}
+
+#three {
+  bottom: 600px;
+  left: 1010px;
+} 
+
+#four {
+  top: 700px;
+  right: 1200px;
+}
+
+#five {
+  top: 1200px;
+  right: 100px;
+} 
+  
+#six {
+  top: 2000px;
+  left: 200px;
+}
+  
+#headshot, #bust, #fullbody {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+}
+
+.title {
+  background-color: var(--yellow);
+}
+
+
+
+/*LINKS*/
+
+a {
+  color: white;
+}
+
+a:hover {
+  color: var(--yellow);
+}
+
+a:visited {
+  color: var(--teal);
+}
+
+/*MOBILE*/
+@media (max-width: 640px) {
+  
+  .star {
+    display: none;
+  }
+
+  #sites, .img-star {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    margin-inline: auto;
+  }
+  
+   #container {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  #content {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+  }
+
+  
+  #talk, #offer-text, h4, .info, li {
+    width: 100%;
+    max-width: 32rem;
+  }
+
+  h4 {
+    width: fit-content;
+  }
+
+h1 {
+  font-size: 100px;
+}
+
+#headshot, #bust, #fullbody {
+  display: flex;
+  flex-direction: column;
+}
+}
