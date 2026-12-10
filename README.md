@@ -1,11 +1,4 @@
-<!--
-HOW TO USE THIS TEMPLATE
 
-1. Copy everything in this file.
-2. Paste it over everything in the README.md of your portfolio repository.
-3. Replace every [bracketed] part with your own words and links.
-4. Delete this comment block, from the first line down to the arrow on the next line.
--->
 
 # [Your Name] · Portfolio and Product Landing Page
 
@@ -15,58 +8,58 @@ DESN 368 · Web Design + Code 1 · Fall 2026 · Eastern Washington University
 
 This repository documents my journey through DESN 368, where I learned to build for the web with HTML and CSS, and how the web works at the source level.
 
-- [View my live site](https://jreis.github.io/desn368-portfolio/)
-- [View my learning log](https://[your-username].github.io/[your-repo-name]/learning-log.html): weekly progress and exercises
+- [View my live site](https://j-freis.github.io/desn368-portfolio/)
+- [View my learning log](https://j-freis.github.io/desn368-portfolio/learning-log.html): weekly progress and exercises
 
 ## My service
 
-I make [what you offer] for [who it is for].
+I make [customed commissioned artwork] for [those who want illustrated drawings of their created characters or family/friends].
 
-My call to action: [the words on your button]
+My call to action: [What would you like drawn?]
 
-- [Service 1]
-- [Service 2]
-- [Service 3]
+- [Headshot]
+- [Busts]
+- [Fullbody]
 
 ## Design direction
 
 For my site, I pursued a [describe your vibe in 2-3 words] aesthetic.
 
-- **Heading font:** [Font Name]
-- **Body font:** [Font Name]
-- **Background:** [Hex Code]
-- **Text:** [Hex Code]
-- **Accent:** [Hex Code]
-- **Secondary:** [Hex Code]
-- **Error or success:** [Hex Code]
+- **Heading font:** [Freckle Face]
+- **Body font:** [Fredoka]
+- **Background:** [#1C2C6E]
+- **Text:** [#1C2C6E]
+- **Accent:** [#39D2C5]
+- **Secondary:** [#F3E9B1]
+- **Error or success:** [N/A]
 
-[View my Figma file](https://www.figma.com/file/[your-figma-link])
+[View my Figma file](https://www.figma.com/design/HhhROZR1Pf2tVnRffYVgA9/portfolio-landing-reis-f26?node-id=1-11&p=f&t=0Wi5hSfxhoo29sLG-0])
 
 ## Featured projects
 
 ### The Recipe
 
-[1-sentence description]
+[Recipe for a Stardew Valley food item]
 
-[View project](https://[your-username].github.io/[your-repo-name]/projects/recipe/)
+[View project](https://j-freis.github.io/desn368-portfolio/projects/recipe/index-recipe.html)
 
 ### Tribute Site
 
-[1-sentence description]
+[Tribute to Dungeon Crawler Carl author, Matt Dinnamin]
 
-[View project](https://[your-username].github.io/[your-repo-name]/projects/tribute/)
+[View project](https://j-freis.github.io/desn368-portfolio/projects/tribute/index-tribute.html)
 
 ### Field Guide
 
-[1-sentence description]
+[Field guide for the early 2000s game, Club Penguin]
 
-[View project](https://[your-username].github.io/[your-repo-name]/projects/field-guide/)
+[View project](https://j-freis.github.io/desn368-portfolio/projects/field-guide/index.html)
 
 ### [Work that shows your service]
 
-[1-sentence description]
+[A fullbody drawing of one of my characters used as reference.]
 
-[View it](https://[your-link])
+[View it](img/cecil.jpeg)
 
 ## Technical skills demonstrated
 
@@ -82,22 +75,21 @@ For my site, I pursued a [describe your vibe in 2-3 words] aesthetic.
 
 ### Assets
 
-[List any images, icons or other assets you did not make]
+[Any photographs used were not taken by me. The map in the field guide was taken from the game itself. The spinning disc was taken from gifcity. I made all other gifs and assets.]
 
 ### Tutorials and resources
 
-[Any tutorials or other resources that helped]
+[https://www.w3schools.com/html/]
 
 ### AI assistance
 
-[If used: name the AI and list the prompts you used, such as "Asked Claude why my grid overflowed on a phone"]
+[I used the CodePen AI to assist me with problem solving and helping me learn and processes responsive design and using Grid.]
 
-[If none: "No AI assistance used"]
 
 ## Reflection
 
-[Read my reflection](https://[your-username].github.io/[your-repo-name]/reflection.html)
+[Read my reflection](https://j-freis.github.io/desn368-portfolio/reflections.html)
 
 ---
 
-© 2026 [Your Name]. Built for DESN 368 at Eastern Washington University.
+© 2026 [Jackson Reis]. Built for DESN 368 at Eastern Washington University.

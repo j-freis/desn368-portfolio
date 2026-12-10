@@ -57,8 +57,8 @@ Build page, Part 3, Technical requirements.
 - [x] CSS variables for my fonts, declared once in `:root`.
 - [x] All four link states styled: `:link`, `:visited`, `:hover` and `:active`.
 - [x] One transition on something a visitor touches, such as my call to action or a card.
-- [ ] One keyframe animation, written with `@keyframes`.
-- [ ] A `prefers-reduced-motion` query that switches both off.
+- [x] One keyframe animation, written with `@keyframes`.
+- [x] A `prefers-reduced-motion` query that switches both off.
 - [x] Every `label` in my form has a `for` that matches its field’s `id`.
 - [x] A field shows a visible outline when it has focus.
 - [x] A test message from my form reached my email through Web3Forms.
@@ -69,54 +69,54 @@ Build page, Part 3, Technical requirements.
 ## Part 5 · Reflection
 Build page, Part 4.
 
-- [ ] Made `reflection.html` and linked to it from my footer.
-- [ ] **When code clicked:** answered in three to five sentences.
-- [ ] **The hardest part:** answered in three to five sentences.
-- [ ] **Your design, then and now:** answered in three to five sentences.
-- [ ] **Your process:** answered in three to five sentences.
-- [ ] **What’s next:** answered in three to five sentences.
-- [ ] Wrote all five answers myself, in my own words.
+- [x] Made `reflection.html` and linked to it from my footer.
+- [x] **When code clicked:** answered in three to five sentences.
+- [x] **The hardest part:** answered in three to five sentences.
+- [x] **Your design, then and now:** answered in three to five sentences.
+- [x] **Your process:** answered in three to five sentences.
+- [x] **What’s next:** answered in three to five sentences.
+- [x] Wrote all five answers myself, in my own words.
 
 ## Part 6 · README
 Build page, Part 1, and AI and sources. The README templates are in the templates repository.
 
-- [ ] Replaced my `README.md` with a README template.
-- [ ] Replaced every `[bracketed]` part with my own words and links.
-- [ ] It has my live address and a link to my learning log.
-- [ ] It says what I offer, who it is for, my call to action and my three services.
-- [ ] Design direction: my two fonts, my five colors and a link to my Figma file.
-- [ ] It lists my recipe, my tribute, my field guide and my service work, each with one sentence and a link.
-- [ ] It credits any image, icon or other asset I did not make.
-- [ ] It lists the tutorials and other resources I used.
-- [ ] It names any AI I used and lists my prompts, or says “No AI assistance used”.
-- [ ] Deleted the “How to use” comment block at the top.
+- [x] Replaced my `README.md` with a README template.
+- [x] Replaced every `[bracketed]` part with my own words and links.
+- [x] It has my live address and a link to my learning log.
+- [x] It says what I offer, who it is for, my call to action and my three services.
+- [x] Design direction: my two fonts, my five colors and a link to my Figma file.
+- [x] It lists my recipe, my tribute, my field guide and my service work, each with one sentence and a link.
+- [x] It credits any image, icon or other asset I did not make.
+- [x] It lists the tutorials and other resources I used.
+- [x] It names any AI I used and lists my prompts, or says “No AI assistance used”.
+- [x] Deleted the “How to use” comment block at the top.
 
 ## Part 7 · Turn in
 Build page, Part 6. Due Wednesday, December 9, 1:00 p.m.
 
-- [ ] Committed everything, then clicked **Sync Changes**.
-- [ ] The **Actions** tab shows a green run.
-- [ ] My live address opens the new page in a private window.
-- [ ] Clicked every link on the live site.
-- [ ] Narrowed the window to a phone’s width.
-- [ ] Tabbed through the form.
-- [ ] Pasted my live address into the build assignment’s **Website URL** box.
-- [ ] Pasted my repository’s address in the comment.
-- [ ] Committed this checklist as `CHECKLIST.md`, with every finished box ticked.
+- [x] Committed everything, then clicked **Sync Changes**.
+- [x] The **Actions** tab shows a green run.
+- [x] My live address opens the new page in a private window.
+- [x] Clicked every link on the live site.
+- [x] Narrowed the window to a phone’s width.
+- [x] Tabbed through the form.
+- [x] Pasted my live address into the build assignment’s **Website URL** box.
+- [x] Pasted my repository’s address in the comment.
+- [x] Committed this checklist as `CHECKLIST.md`, with every finished box ticked.
 
 ## Part 8 · Present
 Build page, Part 6. Wednesday, December 9, 1:00 to 3:00 p.m. You have five minutes.
 
-- [ ] I can say what I offer and who it is for, and show my call to action.
-- [ ] I have one piece of work to show and open.
-- [ ] I have one decision in my code to show: a variable, the breakpoint, the form or my motion.
-- [ ] I can say what changed between my Moodz and Vibes and this page.
-- [ ] I can do all four in five minutes.
+- [x] I can say what I offer and who it is for, and show my call to action.
+- [x] I have one piece of work to show and open.
+- [x] I have one decision in my code to show: a variable, the breakpoint, the form or my motion.
+- [x] I can say what changed between my Moodz and Vibes and this page.
+- [x] I can do all four in five minutes.
 
 ## Final gut check
 
-- [ ] Does my portfolio look like ME?
-- [ ] Would I be comfortable showing this to a potential employer or client?
-- [ ] Did I actually build this, or just copy-paste without understanding?
+- [x] Does my portfolio look like ME?
+- [x] Would I be comfortable showing this to a potential employer or client?
+- [x] Did I actually build this, or just copy-paste without understanding?
 
 If any box is unchecked, fix it before you turn it in.

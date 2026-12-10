@@ -106,6 +106,7 @@ p {
 
 ol {
   padding: 40px;
+  width: 60rem;
 }
 
 #extra {
@@ -268,13 +269,14 @@ a {
   color: white;
 }
 
+a:visited {
+  color: var(--teal);
+}
+
 a:hover {
   color: var(--yellow);
 }
 
-a:visited {
-  color: var(--teal);
-}
 
 /*MOBILE*/
 @media (max-width: 640px) {
@@ -319,5 +321,9 @@ h1 {
 #headshot, #bust, #fullbody {
   display: flex;
   flex-direction: column;
+}
+
+ol {
+  width: 32rem;
 }
 }
